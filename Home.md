@@ -1,4 +1,4 @@
-Welcome to the City-Lab urban gardening scheduler wiki!
+#### Welcome to the City-Lab urban gardening scheduler wiki!
 
 We want to build a webtool, that helps urban gardening communities to organize their workload more efficient.
 For that we plan to implement a scheduling software with automated time schedules (for watering plants with regular intervalls etc.) but also manually editable tasks to show the members what need to be done at which time.
