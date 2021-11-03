@@ -5,4 +5,4 @@ For that we plan to implement a scheduling software with automated time schedule
 
 With that, we want to simplify the process of distributing necessary workloads and encourage independent work in the gardens.
 
-While focussing on efficiency, we also want to help out unexperienced members of urban gardening communities to learn about the plants they need to take care of to help them work independent and really feel like a useful and respectable member of the community they are in.
+While focussing on efficiency, we also want to help out unexperienced members of urban gardening communities to learn about the plants they need to take care of to help them work independent and really feel like a useful and respectable member of the community they are in. For this goal, we want to provide either autmatically gathered Encyclopedia data or (by an admin) manually added information for every plant that needs to be taken care of. 
