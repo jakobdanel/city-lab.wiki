@@ -3,7 +3,11 @@
 #### (New unexperienced) member of urban gardening community:
 + Work independetly without always needing an experienced member being present
 + Learning about the plants and tools needed to take care of
++ Unexperienced users can view a plant care chart for plants found in the garden.
 + Easy and quick summarizing overview of what need to be done
++ Users can add new plants with a discription to the database
++ Users get an notification via Mail if a specific plant needs to be watered, if the weather is rainy, the watering counter will be reset.
++ On the welcome page visitors get a short description of what the webtool is about and its purpose.
 
 #### Administrating member of urban gardening community:
 + Easy and quick summarizing overview of what need to be done
