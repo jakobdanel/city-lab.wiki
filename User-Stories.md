@@ -23,3 +23,4 @@
 + As an admin, I can add plants, tools and objects to the database.
 + As an admin, I can edit the database entries.
 + As an admin, I can add and delete users from the community.
++ As an admin, I can be contacted by members and those who want to join.
