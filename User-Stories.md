@@ -3,6 +3,7 @@
 #### Visitors/ People, who want to inform themselves about our garden software
 + As a visitor of the website, I can get information about what this webtool is capable of.
 + As a visitor of the website, I can get contact information of garden administrators of communities which are already using the webtool.
++ As a visitor of the website, I can create an account.
 
 #### (New unexperienced) member of urban gardening community:
 + As a user, I can log in into an account, so I can get specific information about my community garden.
@@ -12,7 +13,8 @@
 + (As a user, I can view a plant care chart for plants found in the garden).
 + As a user, I have an easy and quick summarizing overview of what need to be done.
 + (As a user, I can add new plants with a description to the database).
-+ (As a user, I get notified via Mail if a specific plant needs to be watered).
++ (As a user, I get notified via Mail if I get assigned a task).
++ (As a user, I get notified via Mail if community events are scheduled).
 + As a user, I can report when a tool is lost or when a plant has died to draw attention to it.
 + As a user, I can communicate to other members via a forum.
 
